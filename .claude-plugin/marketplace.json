@@ -33,6 +33,15 @@
       },
       "source": "./plugins/webflow-cli-skills",
       "category": "productivity"
+    },
+    {
+      "name": "frontend-design",
+      "description": "Frontend design skills for Webflow — design system audits, typography setup, color palette management, responsive layout review, and component style guides",
+      "author": {
+        "name": "claude-plugins-official"
+      },
+      "source": "./plugins/frontend-design",
+      "category": "design"
     }
   ]
 }

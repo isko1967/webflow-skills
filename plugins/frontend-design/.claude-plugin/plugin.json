@@ -1,0 +1,6 @@
+{
+  "name": "frontend-design",
+  "description": "Frontend design skills for Webflow — design systems, typography, color palettes, responsive layouts, and component patterns",
+  "version": "1.0.0",
+  "skills": "./skills/"
+}
