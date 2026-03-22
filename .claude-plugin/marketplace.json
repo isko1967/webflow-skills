@@ -33,6 +33,15 @@
       },
       "source": "./plugins/webflow-cli-skills",
       "category": "productivity"
+    },
+    {
+      "name": "superpowers",
+      "description": "Advanced Webflow power-user skills: multi-site management, AI-powered content generation, and deep SEO/performance optimization",
+      "author": {
+        "name": "claude-plugins-official"
+      },
+      "source": "./plugins/superpowers",
+      "category": "productivity"
     }
   ]
 }
