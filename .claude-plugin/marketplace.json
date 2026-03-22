@@ -33,6 +33,15 @@
       },
       "source": "./plugins/webflow-cli-skills",
       "category": "productivity"
+    },
+    {
+      "name": "skill-creator",
+      "description": "Scaffold new Webflow skills with correct frontmatter, directory structure, and conventions",
+      "author": {
+        "name": "claude-plugins-official"
+      },
+      "source": "./plugins/skill-creator",
+      "category": "productivity"
     }
   ]
 }
